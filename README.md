@@ -28,3 +28,4 @@ Acesse http://localhost:8000 no navegador.
 
 Edite o texto da mensagem final dentro da seção de sucesso no HTML. As imagens e respostas são definidas no JavaScript. O projeto usa apenas HTML, CSS e JavaScript.
 # teste-de-turing-natalino
+# teste-de-turing-natalino
