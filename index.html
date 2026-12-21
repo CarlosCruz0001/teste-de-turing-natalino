@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#163e30">
+<meta name="description" content="Um desafio de Natal divertido inspirado em Alan Turing.">
+<title>Teste de Turing Natalino</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<main class="page">
+  <header class="brand"><span class="brand-mark" aria-hidden="true">✳</span><span>O Natal de Turing</span><span class="brand-divider"></span><span class="edition">Edição natalina</span></header>
+  <section class="challenge" id="challenge" aria-labelledby="challenge-title">
+    <header class="challenge-header">
+      <span class="header-decoration" aria-hidden="true">❅</span>
+      <div><p class="kicker">Desafio de humanidade</p><h1 id="challenge-title">Teste de Turing Natalino</h1></div>
+      <span class="header-decoration" aria-hidden="true">❅</span>
+    </header>
+    <div class="challenge-content">
+      <h2>Selecione todas as imagens que representam o <strong>espírito natalino.</strong></h2>
+      <div class="grid" id="grid" aria-label="Imagens do desafio"></div>
+      <p id="status" class="status" role="status" aria-live="polite">Selecione todas as imagens natalinas para continuar.</p>
+      <div class="actions">
+        <label class="human"><input type="checkbox" id="human"><span class="check-box" aria-hidden="true">✓</span><span>Não sou um robô.<small>Só estou em modo férias.</small></span></label>
+        <button class="verify" id="verify">Verificar</button>
+      </div>
+      <div class="lower-row"><button class="reset" id="reset"><span aria-hidden="true">↻</span> Novo desafio</button></div>
+    </div>
+  </section>
+  <section class="success" id="success" hidden aria-labelledby="success-title">
+    <div class="success-portrait" role="img" aria-label="Alan Turing com gorro de Papai Noel"></div>
+    <div class="success-content"><div class="seal" aria-hidden="true">✓</div><p class="success-kicker">Humanidade confirmada!</p><h1 id="success-title" tabindex="-1">Feliz Natal!</h1><p>Que o Natal seja um tempo de serenidade, união e renovação, fortalecendo os laços que dão sentido à nossa caminhada.</p><div class="joke">Você passou no teste de Turing.<br>Agora pode ativar o modo férias! 🎄</div><button id="again" class="verify">Jogar novamente</button></div>
+  </section>
+  <footer class="footer"><span class="ornament" aria-hidden="true">❄</span><p>Feliz Natal e boas festas!</p><span class="ornament" aria-hidden="true">❄</span></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
